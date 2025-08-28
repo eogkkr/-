@@ -1,0 +1,16 @@
+{
+  "name": "military-tactics-history",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "^14.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-simple-maps": "^3.0.0",
+    "react-vertical-timeline-component": "^3.6.4"
+  }
+}
